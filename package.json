@@ -1,6 +1,6 @@
 {
   "name": "babel-plugin-baseline",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Plugin de Babel que transpila solo las features que no están en baseline según el año configurado usando @web-features/baseline y preset-env.",
   "main": "lib/index.js",
   "scripts": {

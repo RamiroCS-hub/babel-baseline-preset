@@ -1,6 +1,7 @@
 # babel-baseline-preset
 
 Preset de Babel que transpila (y añade polyfills cuando procede) solo para las features que NO están en el *baseline* del año configurado.
+Contribute here: https://github.com/RamiroCS-hub/babel-baseline-preset
 
 ## Características clave
 
