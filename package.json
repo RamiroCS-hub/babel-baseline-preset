@@ -1,0 +1,27 @@
+{
+  "name": "babel-plugin-baseline",
+  "version": "0.1.1",
+  "description": "Plugin de Babel que transpila solo las features que no están en baseline según el año configurado usando @web-features/baseline y preset-env.",
+  "main": "lib/index.js",
+  "scripts": {
+    "prepare": "node scripts/build.js",
+    "build": "node scripts/build.js",
+    "generate:whitelist": "node scripts/generate-whitelist.js",
+    "test:run": "node test/run-plugin.js"
+  },
+  "keywords": [
+    "babel-plugin",
+    "baseline",
+    "web-features",
+    "preset-env"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/core": "^7.25.0",
+    "@babel/preset-env": "^7.25.0",
+    "@babel/compat-data": "^7.25.0",
+    "core-js": "^3.37.1",
+    "web-features": "^1.0.0"
+  }
+}
